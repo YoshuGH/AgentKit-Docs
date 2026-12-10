@@ -40,6 +40,7 @@ export default defineConfig({
             'guides/mvvm',
             'guides/captures',
             'guides/asset-validation',
+            'guides/editor-session',
           ],
         },
         {

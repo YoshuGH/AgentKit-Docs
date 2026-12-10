@@ -12,5 +12,6 @@ AgentKit groups its tools by editor workflow. An MCP client can discover the gro
 | `AgentKitMVVMTools` | `describe_mvvm`, `set_viewmodel_context` | Inspect viewmodels and bindings, or change how an existing viewmodel is created. |
 | `AgentKitCaptureTools` | `CaptureWidget`, `CaptureAnimation`, `CaptureSlate` | Save PNG previews of widgets, animation poses, or the editor UI. |
 | `AgentKitAssetTools` | `validate_assets` | Load-check assets and report Blueprint compiler diagnostics. |
+| `AgentKitEditorTools` | `get_dirty_packages`, `quit_editor` | List unsaved assets and maps, or close the editor with optional discard. |
 
 The separate MCP tool `agentkit_view_image` lets the agent view a saved capture as an image when it lacks local file access.
