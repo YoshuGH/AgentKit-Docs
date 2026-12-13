@@ -12,6 +12,12 @@ Use AgentKit to create or inspect non-widget Blueprints. For an Actor Blueprint,
 
 You get an Actor Blueprint with a default prompt you can override per instance in the editor.
 
+## Group related logic
+
+> In `BP_InteractionMarker`, set up the prompt when play begins. Put the event and its setup logic in a comment box named “Initialize prompt.”
+
+Open the Event Graph to see the nodes arranged from left to right, with the event and its setup logic inside the named box. AgentKit arranges each graph it builds.
+
 ## Inspect specific graphs
 
 > List the graphs in my existing `BP_InteractableDoor`. Then read only `UpdatePrompt` and tell me where it gets the prompt text.
