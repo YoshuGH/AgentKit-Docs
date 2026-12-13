@@ -11,3 +11,9 @@ Usa AgentKit para crear o inspeccionar Blueprints que no sean widgets. Para un A
 3. Informa los diagnósticos que devuelva `validate_assets`.
 
 Obtienes un Actor Blueprint con un texto predeterminado que puedes cambiar por instancia en el editor.
+
+## Inspeccionar grafos específicos
+
+> Enumera los grafos de mi Blueprint `BP_InteractableDoor`. Después lee solo `UpdatePrompt` y dime de dónde obtiene el texto de la interacción.
+
+El agente enumera los nombres de los grafos, lee únicamente `UpdatePrompt` y explica de dónde viene el texto. Por ejemplo, puede indicar que la función lee `PromptText` de la instancia actual.
