@@ -7,9 +7,15 @@ Use AgentKit to build a UMG layout, add Blueprint variables and supported graph 
 > Create `WBP_InventoryHeader` as a new Widget Blueprint under `/Game/AgentKitDemo`. Put “Inventory” and “0 items” in a padded horizontal row. Validate the asset and show me the layout.
 
 1. The agent uses `build_widget` to create the row and its text widgets, then compiles and saves the Widget Blueprint.
-2. It reads the resulting hierarchy and layout with `describe_widget`. It can skip graphs for a layout-only review.
+2. It reads the resulting hierarchy and layout with `describe_widget`.
 3. It runs `validate_assets` for diagnostics and uses `CaptureWidget` to render the layout.
 
 You get a Widget Blueprint you can open in the UMG Designer and a preview you can compare with the layout you requested.
 
 ![WBP_InventoryHeader rendered with “Inventory” and “0 items” in a padded row](../../../assets/screenshots/widgets.png)
+
+## Inspect specific graphs
+
+> Show me the widget hierarchy and graph names in my existing `WBP_InventoryPanel`. Read only `RefreshCount` and tell me how it updates the item count.
+
+The agent summarizes the layout, lists the graph names, and reads `RefreshCount` to explain how the item count reaches the text widget.

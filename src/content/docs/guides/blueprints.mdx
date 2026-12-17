@@ -11,3 +11,9 @@ Use AgentKit to create or inspect non-widget Blueprints. For an Actor Blueprint,
 3. It reports any diagnostics from `validate_assets`.
 
 You get an Actor Blueprint with a default prompt you can override per instance in the editor.
+
+## Inspect specific graphs
+
+> List the graphs in my existing `BP_InteractableDoor`. Then read only `UpdatePrompt` and tell me where it gets the prompt text.
+
+The agent lists the graph names, reads just `UpdatePrompt`, and explains where the text comes from. For example, it might report that the function reads `PromptText` from the current instance.
