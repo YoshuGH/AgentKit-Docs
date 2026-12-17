@@ -1,0 +1,17 @@
+---
+title: Editor session
+---
+
+Check for unsaved changes before closing Unreal Editor. The agent can list unsaved assets and maps without changing them.
+
+> Which assets and maps have unsaved changes? Keep Unreal Editor open.
+
+The agent reports the package paths, such as `/Game/UI/WBP_Menu` and `/Game/Maps/MainMenu`, or tells you that there are no unsaved changes.
+
+> Close Unreal Editor and let me review any unsaved changes.
+
+The agent receives a response before Unreal requests the close. If there are unsaved changes, Unreal opens its usual save dialog. The agent cannot use the editor connection while the dialog is open. Choose **Cancel** to keep Unreal open.
+
+> Close Unreal Editor and discard all unsaved changes.
+
+The agent reports which packages were marked for discard. Unreal leaves their saved files intact, and reopening the project loads the last saved versions. If the close is cancelled, those changes are marked as unsaved again so you can still save them.

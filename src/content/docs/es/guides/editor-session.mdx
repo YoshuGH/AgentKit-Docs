@@ -1,0 +1,17 @@
+---
+title: Sesión del editor
+---
+
+Revisa los cambios sin guardar antes de cerrar Unreal Editor. El agente puede listar los recursos y mapas con cambios pendientes sin modificarlos.
+
+> ¿Qué recursos y mapas tienen cambios sin guardar? Deja abierto Unreal Editor.
+
+El agente informa las rutas de los paquetes, como `/Game/UI/WBP_Menu` y `/Game/Maps/MainMenu`, o te confirma que no hay cambios sin guardar.
+
+> Cierra Unreal Editor y déjame revisar los cambios sin guardar.
+
+El agente recibe una respuesta antes de que Unreal solicite el cierre. Si hay cambios sin guardar, Unreal abre su cuadro de diálogo habitual. Mientras esté abierto, el agente no puede comunicarse con el editor. Elige **Cancelar** para mantener Unreal abierto.
+
+> Cierra Unreal Editor y descarta todos los cambios sin guardar.
+
+El agente informa qué paquetes se marcaron para descartar. Unreal deja intactos los archivos guardados y, al volver a abrir el proyecto, carga las últimas versiones guardadas. Si se cancela el cierre, esos cambios vuelven a marcarse como no guardados para que todavía puedas guardarlos.
